@@ -1,13 +1,13 @@
 provider "google" {
     project = "hari-chandu-anunay"
-    region = "us-central1"
+    region = "us-east4"
 }
 
 resource "google_compute_instance" "tf_vms" {
     count = 2
     name = "terraform-${count.index}"
     machine_type = "e2-medium"
-    zone = "us-central1-a"
+    zone = "us-east4-a"
     boot_disk {
       initialize_params {
         image = "ubuntu-os-cloud/ubuntu-2204-lts"
